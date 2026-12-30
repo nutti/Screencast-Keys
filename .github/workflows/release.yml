@@ -70,7 +70,7 @@ jobs:
           path: dist
       - name: Create Release
         id: create_release
-        uses: actions/create-release@v1
+        uses: softprops/action-gh-release@v2
         env:
           GITHUB_TOKEN: ${{ secrets.TOKEN_FOR_ACTIONS }}
         with:
@@ -78,12 +78,4 @@ jobs:
           release_name: ${{ github.ref }}
           draft: true
           prerelease: false
-      - name: Publish Add-on to GitHub Release Page
-        uses: actions/upload-release-asset@v1
-        env:
-          GITHUB_TOKEN: ${{ secrets.TOKEN_FOR_ACTIONS }}
-        with:
-          upload_url: ${{ steps.create_release.outputs.upload_url }}
-          asset_path: dist/screencast_keys-github-release/screencast_keys.zip
-          asset_name: screencast_keys.zip
-          asset_content_type: application/zip
+          files: dist/screencast_keys-github-release/screencast_keys.zip

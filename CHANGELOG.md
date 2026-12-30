@@ -5,7 +5,7 @@
 ## [Unreleased](https://github.com/nutti/Screencast-Keys/compare/v4.3.0...master)
 
 <!-- markdownlint-disable-next-line MD013 -->
-## [Version 4.3.0](https://github.com/nutti/Screencast-Keys/compare/v4.2.0...v4.3.0) - 2026.X.XX
+## [Version 4.3.0](https://github.com/nutti/Screencast-Keys/compare/v4.2.0...v4.3.0) - 2026.12.30
 
 ### Updated Features
 
