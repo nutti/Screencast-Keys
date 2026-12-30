@@ -66,6 +66,7 @@ addon_keymaps = []
 is_startup = True
 
 
+# pylint: disable=E0606
 @bpy.app.handlers.persistent
 def load_post_handler(_):
     # pylint: disable=W0603

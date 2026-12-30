@@ -57,7 +57,7 @@ def parse_struct_variables(code_body):
                 name = name[1:] if var["is_pointer"] else name
                 m2 = re.search(r"^([a-zA-Z0-9_]+)(\[([0-9]+)\])*$", name)
                 if not m2:
-                    raise Exception(f"Unexpected line: {line}")
+                    raise ValueError(f"Unexpected line: {line}")
                 var["name"] = m2.group(1)
                 if m2.group(2):
                     var["array_element_num"] = int(m2.group(3))
@@ -154,7 +154,7 @@ def parse_struct(target, source_file_path, struct_name):
             if m:
                 break
     else:
-        raise Exception(f"Struct {struct_name} is not found.")
+        raise ValueError(f"Struct {struct_name} is not found.")
 
     variables = parse_struct_variables(struct_code_body)
 
@@ -221,7 +221,7 @@ def parse_enum(target, source_file_path, enum_name):
             if m:
                 break
     else:
-        raise Exception(f"Enumerator {enum_name} is not found.")
+        raise ValueError(f"Enumerator {enum_name} is not found.")
 
     items = parse_enum_items(enum_code_body)
 
