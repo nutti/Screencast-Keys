@@ -71,9 +71,8 @@ jobs:
       - name: Create Release
         id: create_release
         uses: softprops/action-gh-release@v2
-        env:
-          GITHUB_TOKEN: ${{ secrets.TOKEN_FOR_ACTIONS }}
         with:
+          token: ${{ secrets.TOKEN_FOR_ACTIONS }}
           tag_name: ${{ github.ref }}
           release_name: ${{ github.ref }}
           draft: true
