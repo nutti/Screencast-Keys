@@ -85,6 +85,7 @@ Thanks for the contribution to this project.
 * [**@Kureii**](https://github.com/Kureii)
 * [**@Andrej730**](https://github.com/Andrej730)
 * [**@JingRyu**](https://github.com/JingRyu)
+* [**@karlisup**](https://github.com/karlisup)
 
 ### Sponsors
 

@@ -2,7 +2,26 @@
 
 # Change Log
 
-## [Unreleased](https://github.com/nutti/Screencast-Keys/compare/v4.2.0...master)
+## [Unreleased](https://github.com/nutti/Screencast-Keys/compare/v4.3.0...master)
+
+<!-- markdownlint-disable-next-line MD013 -->
+## [Version 4.3.0](https://github.com/nutti/Screencast-Keys/compare/v4.2.0...v4.3.0) - 2026.X.XX
+
+### Updated Features
+
+* Added options
+  * Mouse Style: Change the mouse figure style of the hold mouse status
+  * Active Color: Change the fill color of a pressed mouse button
+  * Mouse Background: The mouse body is filled with color if enabled
+
+### Other Updates
+
+* Fix bugs
+
+### Contributors
+
+* [**@JingRyu**](https://github.com/JingRyu)
+* [**@karlisup**](https://github.com/karlisup)
 
 <!-- markdownlint-disable-next-line MD013 -->
 ## [Version 4.2.2](https://github.com/nutti/Screencast-Keys/compare/v4.2.1...v4.2.2) - 2026.3.22
